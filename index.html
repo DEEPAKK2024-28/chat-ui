@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Social Chat UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-br from-gray-900 to-gray-800 text-white h-screen flex">
+
+  <!-- Sidebar -->
+  <div class="w-20 bg-gray-900 flex flex-col items-center py-6 space-y-5">
+    <img src="https://i.pravatar.cc/100?img=1" class="w-12 h-12 rounded-full border-2 border-blue-500">
+    <img src="https://i.pravatar.cc/100?img=2" class="w-12 h-12 rounded-full opacity-70">
+    <img src="https://i.pravatar.cc/100?img=3" class="w-12 h-12 rounded-full opacity-70">
+  </div>
+
+  <!-- Chat Area -->
+  <div class="flex-1 flex flex-col">
+
+    <!-- Header -->
+    <div class="bg-gradient-to-r from-blue-600 to-indigo-600 px-6 py-4 flex items-center justify-between shadow-lg">
+      <div class="flex items-center gap-3">
+        <img src="https://i.pravatar.cc/100?img=5" class="w-10 h-10 rounded-full border-2 border-white">
+        <div>
+          <h1 class="font-semibold text-lg">Alex</h1>
+          <p class="text-sm text-green-300">Online</p>
+        </div>
+      </div>
+      <button class="bg-white/20 px-4 py-1 rounded-full text-sm hover:bg-white/30">
+        Profile
+      </button>
+    </div>
+
+    <!-- Messages -->
+    <div class="flex-1 px-6 py-4 space-y-5 overflow-y-auto">
+
+      <!-- Incoming -->
+      <div class="flex items-start gap-3">
+        <img src="https://i.pravatar.cc/100?img=5" class="w-8 h-8 rounded-full">
+        <div class="bg-gray-700 p-3 rounded-2xl rounded-tl-none max-w-sm">
+          Hey! Did you finish the project?
+        </div>
+      </div>
+
+      <!-- Outgoing -->
+      <div class="flex justify-end items-end gap-3">
+        <div class="bg-blue-500 p-3 rounded-2xl rounded-tr-none max-w-sm">
+          Yeah, I just submitted it!
+        </div>
+        <img src="https://i.pravatar.cc/100?img=8" class="w-8 h-8 rounded-full">
+      </div>
+
+      <!-- Incoming -->
+      <div class="flex items-start gap-3">
+        <img src="https://i.pravatar.cc/100?img=5" class="w-8 h-8 rounded-full">
+        <div class="bg-gray-700 p-3 rounded-2xl rounded-tl-none max-w-sm">
+          Awesome! 🎉
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Input -->
+    <div class="px-6 py-4 bg-gray-900 flex gap-3 items-center">
+      <input
+        type="text"
+        placeholder="Type a message..."
+        class="flex-1 bg-gray-700 rounded-full px-5 py-2 focus:outline-none focus:ring focus:ring-blue-500"
+      />
+      <button class="bg-blue-500 px-6 py-2 rounded-full hover:bg-blue-600 transition">
+        Send
+      </button>
+    </div>
+
+  </div>
+
+</body>
+</html>
